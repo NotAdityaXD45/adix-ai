@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>ADIX AI</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================
+     STARTUP SCREEN
+===================================== -->
+
+<section id="startup">
+
+    <div class="startup-grid"></div>
+
+    <div class="startup-content">
+
+        <div class="startup-orb">
+
+            <div class="startup-ring ring-one"></div>
+            <div class="startup-ring ring-two"></div>
+            <div class="startup-ring ring-three"></div>
+
+            <div class="startup-core">
+                A
+            </div>
+
+        </div>
+
+
+        <div class="startup-brand">
+            ADIX
+        </div>
+
+        <div class="startup-title">
+            AI ASSISTANT SYSTEM
+        </div>
+
+
+        <div
+            id="startupText"
+            class="startup-status"
+        >
+            INITIALIZING ADIX...
+        </div>
+
+
+        <div class="progress-box">
+
+            <div id="startupProgress"></div>
+
+        </div>
+
+
+        <div
+            id="startupPercent"
+            class="startup-percent"
+        >
+            0%
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     MAIN APPLICATION
+===================================== -->
+
+<section id="app">
+
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="brand">
+
+            <div class="brand-logo">
+                A
+            </div>
+
+            <div>
+
+                <div class="brand-name">
+                    ADIX
+                </div>
+
+                <div class="brand-status">
+
+                    <span></span>
+
+                    SYSTEM ONLINE
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <button
+            id="newChat"
+            class="new-chat"
+        >
+            + NEW CHAT
+        </button>
+
+    </header>
+
+
+
+    <!-- MAIN LAYOUT -->
+
+    <div class="layout">
+
+
+        <!-- =================================
+             LEFT SIDEBAR
+        ================================== -->
+
+        <aside class="left-sidebar">
+
+            <div class="sidebar-brand">
+                ADIX
+            </div>
+
+
+            <button
+                class="sidebar-button active"
+                id="newChatSide"
+            >
+                <span>＋</span>
+                New Chat
+            </button>
+
+
+            <div class="sidebar-label">
+                TOOLS
+            </div>
+
+
+            <button class="sidebar-button">
+                <span>⌕</span>
+                Web Search
+            </button>
+
+
+            <button class="sidebar-button">
+                <span>&lt;/&gt;</span>
+                Coding
+            </button>
+
+
+            <button class="sidebar-button">
+                <span>✦</span>
+                Image Generator
+            </button>
+
+
+            <button class="sidebar-button">
+                <span>▣</span>
+                File Analyzer
+            </button>
+
+
+            <button class="sidebar-button">
+                <span>▶</span>
+                YouTube Search
+            </button>
+
+
+            <div class="sidebar-bottom">
+
+                <div class="online-box">
+
+                    <span></span>
+
+                    ADIX ONLINE
+
+                </div>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =================================
+             CHAT
+        ================================== -->
+
+        <main class="chat-area">
+
+
+            <!-- WELCOME -->
+
+            <div id="welcome">
+
+                <div
+                    id="voiceOrb"
+                    class="voice-orb"
+                >
+
+                    <div class="voice-ring vr-one"></div>
+                    <div class="voice-ring vr-two"></div>
+                    <div class="voice-ring vr-three"></div>
+
+                    <div class="voice-core">
+                        A
+                    </div>
+
+                </div>
+
+
+                <h1>
+                    Hello, I'm
+                    <span>ADIX</span>
+                </h1>
+
+
+                <p>
+                    Your personal AI assistant
+                </p>
+
+
+                <div class="suggestions">
+
+                    <button data-prompt="What can you do?">
+                        What can you do?
+                    </button>
+
+                    <button data-prompt="Explain artificial intelligence simply">
+                        Explain AI
+                    </button>
+
+                    <button data-prompt="Help me with Python coding">
+                        Help me code
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- MESSAGES -->
+
+            <div id="messages"></div>
+
+
+
+            <!-- INPUT -->
+
+            <div class="input-area">
+
+                <div class="input-box">
+
+                    <textarea
+                        id="input"
+                        rows="1"
+                        placeholder="Message ADIX..."
+                    ></textarea>
+
+
+                    <button
+                        id="mic"
+                        title="Voice input"
+                    >
+                        🎙
+                    </button>
+
+
+                    <button
+                        id="send"
+                        title="Send message"
+                    >
+                        ➤
+                    </button>
+
+                </div>
+
+
+                  
+                  <span style="font-size: 12px; font-weight: 900; font-family: 'Times New Roman', serif; color: #00bfff; text-shadow: 0px 0px 20px #00eeff">ADIX AI • Powered by ADIX AGENCY</span>
+
+            </div>
+
+
+        </main>
+
+
+
+        <!-- =================================
+             RIGHT PANEL
+        ================================== -->
+
+        <aside class="right-panel">
+
+
+            <div class="right-title">
+                ADIX TOOLS
+            </div>
+
+
+            <div class="tool-card">
+
+                <div class="tool-icon">
+                    ⌕
+                </div>
+
+                <div>
+                    <b>Web Search</b>
+                    <small>Search the internet</small>
+                </div>
+
+            </div>
+
+
+            <div class="tool-card">
+
+                <div class="tool-icon">
+                    &lt;/&gt;
+                </div>
+
+                <div>
+                    <b>Code</b>
+                    <small>Programming assistant</small>
+                </div>
+
+            </div>
+
+
+            <div class="tool-card">
+
+                <div class="tool-icon">
+                    ✦
+                </div>
+
+                <div>
+                    <b>Images</b>
+                    <small>Create images</small>
+                </div>
+
+            </div>
+
+
+            <div class="tool-card">
+
+                <div class="tool-icon">
+                    ▣
+                </div>
+
+                <div>
+                    <b>Files</b>
+                    <small>Analyze documents</small>
+                </div>
+
+            </div>
+
+
+            <div class="voice-card">
+
+                <div class="voice-card-title">
+                    ADIX VOICE
+                </div>
+
+
+                <div class="mini-orb">
+
+                    <div class="mini-core">
+                        A
+                    </div>
+
+                </div>
+
+
+                <div class="voice-ready">
+                    ● VOICE READY
+                </div>
+
+            </div>
+
+
+        </aside>
+
+
+    </div>
+
+
+</section>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
